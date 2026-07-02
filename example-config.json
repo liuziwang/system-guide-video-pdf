@@ -1,0 +1,94 @@
+{
+  "system_name": "兰丁两癌工具信息管理系统",
+  "version": "V1.0",
+  "date": "2026-07-02",
+  "base_url": "http://192.168.3.87:5173",
+  "credentials": {
+    "username": "admin",
+    "password": "123456"
+  },
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "output_dir": "guide_output",
+  "pages": [
+    {
+      "name": "登录页",
+      "path": "/login",
+      "narration": "欢迎使用兰丁两癌工具信息管理系统。请在登录页面输入您的账号和密码，点击登录按钮进入系统。",
+      "description": "系统入口页面，提供账号密码登录验证功能。",
+      "screenshot": "guide_output/01_screenshots/01_登录页.png",
+      "steps": [
+        "打开系统访问地址",
+        "输入账号和密码",
+        "点击登录按钮进入首页"
+      ],
+      "notes": [
+        "首次登录建议修改默认密码",
+        "如忘记密码请联系系统管理员"
+      ]
+    },
+    {
+      "name": "首页",
+      "path": "/welcome",
+      "narration": "进入首页后，您可以查看近七天接口接收数量、当天接收数量以及核心业务入口，快速了解系统整体运行情况。",
+      "description": "系统首页数据看板，展示关键业务指标和快捷入口。",
+      "screenshot": "guide_output/01_screenshots/02_首页.png",
+      "steps": [
+        "查看近七天接收数据趋势图",
+        "查看当天接收统计柱状图",
+        "通过核心业务入口快速跳转功能模块"
+      ],
+      "notes": [
+        "首页数据实时刷新",
+        "图表支持缩放和交互查看"
+      ]
+    },
+    {
+      "name": "样本列表",
+      "path": "/sampleManagement/sampleList",
+      "narration": "样本列表模块支持按时间、就诊号、样本状态、HPV 等条件组合查询，并提供批量导出、批量上报、批量删除等便捷操作。",
+      "description": "样本全流程管理页面，支持查询、导出、上报、删除等批量操作。",
+      "screenshot": "guide_output/01_screenshots/03_样本列表.png",
+      "steps": [
+        "设置筛选条件查询目标样本",
+        "勾选需要操作的样本记录",
+        "点击批量操作按钮完成导出/上报/删除"
+      ],
+      "notes": [
+        "批量删除的数据会进入数据回收站",
+        "上报前请确认样本信息完整"
+      ]
+    },
+    {
+      "name": "数据绑定",
+      "path": "/sampleManagement/sampleAsyn",
+      "narration": "数据绑定模块通过 A 码查询湖北省妇幼项目基础信息，绑定 D 码并标识 TCT 或 TCT 加 HPV 检测类型，支持异常校验提示。",
+      "description": "实现 A 码与 D 码关联绑定，确保样本与项目信息一一对应。",
+      "screenshot": "guide_output/01_screenshots/04_数据绑定.png",
+      "steps": [
+        "输入 A 码查询项目基础信息",
+        "扫描或输入 D 码样本编号",
+        "选择检测类型后保存绑定关系"
+      ],
+      "notes": [
+        "A 码和 D 码格式异常会即时提示",
+        "重复绑定需要通过系统校验"
+      ]
+    },
+    {
+      "name": "阳性率年龄分布",
+      "path": "/dataDisplay/positiveAge",
+      "narration": "阳性率年龄分布模块以图表形式展示不同年龄段筛查人数、阳性人数和阳性率，辅助分析高风险年龄人群。",
+      "description": "按年龄段维度统计阳性率分布，支持多种图表展示。",
+      "screenshot": "guide_output/01_screenshots/05_阳性率年龄分布.png",
+      "steps": [
+        "选择统计年份",
+        "查看各年龄段阳性率柱状图",
+        "切换图表类型观察数据分布"
+      ],
+      "notes": [
+        "数据按年度汇总",
+        "支持导出统计报表"
+      ]
+    }
+  ]
+}
